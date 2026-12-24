@@ -337,7 +337,7 @@ async function verifyKey(rt, key) {
 }
 
 const envDir = (name, fb, home) => { const v = process.env[name]?.trim(); return !v ? fb : (v.startsWith("~/") ? pj(home, v.slice(2)) : pr(v)); };
-const vscodeDir = (home) => process.platform === "darwin" ? pj(home, "Library", "Application Support", "Code", "User") : process.platform === "win32" ? pj(process.env.APPDATA || pj(home, "AppData", "Roaming"), "Code", "User") : pj(process.env.XDG_CONFIG_HOME || pj(home, ".config"), "Code", "User");
+const vscodeDir = (home) => { const d = pr(home) === pr(os.homedir()); return process.platform === "darwin" ? pj(home, "Library", "Application Support", "Code", "User") : process.platform === "win32" ? pj((d && process.env.APPDATA) || pj(home, "AppData", "Roaming"), "Code", "User") : pj((d && process.env.XDG_CONFIG_HOME) || pj(home, ".config"), "Code", "User"); };
 const escToml = (s) => String(s).replace(/\\/g, "\\\\").replace(/"/g, '\\"').replace(/\n/g, "\\n").replace(/\r/g, "\\r").replace(/\t/g, "\\t");
 const tomlBlock = (name, url, auth) => `[mcp_servers.${name}]\nurl = "${escToml(url)}"\n${auth ? `\n[mcp_servers.${name}.http_headers]\nAuthorization = "Bearer ${escToml(auth)}"\n` : ""}`;
 

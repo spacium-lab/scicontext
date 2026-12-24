@@ -772,7 +772,7 @@ test("setup writes Antigravity global skill path and respects CLAUDE_CONFIG_DIR 
   const srv = await startMockServer((req, res) => sendJson(res, 200, { data: { tier: "pro", credits_remaining: 42 } }));
   try {
     const res = await runCli(["setup", "--home", tmpHome, "--url", srv.baseUrl, "--api-key", "sc_live_envtest", "--json"], {
-      env: { CLAUDE_CONFIG_DIR: customClaude, CODEX_HOME: customCodex },
+      env: { CLAUDE_CONFIG_DIR: customClaude, CODEX_HOME: customCodex, XDG_CONFIG_HOME: path.join(tmpHome, "ignored-xdg") },
     });
     assert.equal(res.code, 0, res.stderr);
     const out = JSON.parse(res.stdout);
