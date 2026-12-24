@@ -5,7 +5,7 @@
   "description": "Zero-dependency CLI and remote Streamable HTTP MCP installer for SciContext Public API v1 (scicontext.com).",
   "type": "module",
   "bin": {
-    "scicontext": "./bin/scicontext.mjs"
+    "scicontext": "bin/scicontext.mjs"
   },
   "files": [
     "bin/",
@@ -43,6 +43,6 @@
   "homepage": "https://scicontext.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/spacium-lab/scicontext"
+    "url": "git+https://github.com/spacium-lab/scicontext.git"
   }
 }

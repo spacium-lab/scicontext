@@ -105,7 +105,7 @@ test("package.json, ecosystem manifests, SKILL.md <= 80 lines, and lean bundle r
   assert.equal(pkg.type, "module");
   assert.equal(pkg.engines.node, ">=18");
   assert.deepEqual(pkg.dependencies, {});
-  assert.equal(pkg.bin.scicontext, "./bin/scicontext.mjs");
+  assert.equal(pkg.bin.scicontext, "bin/scicontext.mjs");
 
   const cliBytes = fs.statSync(BIN_PATH).size;
   assert.ok(cliBytes < 78000, `CLI bin size ${cliBytes} bytes must be < 78000`);
