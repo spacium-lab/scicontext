@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "name": "scicontext",
+  "display_name": "SciContext",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI, Remote MCP (9 tools), and Agent Skill for verified Physics, Math, and CS literature.",
+  "homepage": "https://scicontext.com",
+  "repository": "https://github.com/spacium-lab/scicontext",
+  "license": "MIT",
+  "skills": [
+    "skills/scicontext/SKILL.md"
+  ],
+  "mcp": "mcp.json"
+}

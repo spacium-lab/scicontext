@@ -1,0 +1,19 @@
+{
+  "name": "scicontext-marketplace",
+  "owner": {
+    "name": "Spacium Lab",
+    "email": "support@scicontext.com"
+  },
+  "metadata": {
+    "description": "Official SciContext plugin marketplace for verified scientific literature and theorem lookup."
+  },
+  "plugins": [
+    {
+      "name": "scicontext",
+      "source": "./",
+      "description": "SciContext Public API v1 Remote MCP and Agent Skill for Physics, Math, and CS research.",
+      "version": "1.0.0",
+      "skills": ["./skills/scicontext"]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "scicontext",
+  "mcpName": "com.scicontext/scicontext",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI and remote Streamable HTTP MCP installer for SciContext Public API v1 (scicontext.com).",
+  "type": "module",
+  "bin": {
+    "scicontext": "./bin/scicontext.mjs"
+  },
+  "files": [
+    "bin/",
+    "examples/",
+    "skills/",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "CONTRIBUTING.md",
+    "server.json",
+    "plugin.json",
+    "mcp.json",
+    ".claude-plugin/"
+  ],
+  "scripts": {
+    "test": "node --test test/cli.test.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "keywords": [
+    "scicontext",
+    "mcp",
+    "physics",
+    "arxiv",
+    "latex",
+    "theorems",
+    "research",
+    "bibtex",
+    "context7"
+  ],
+  "license": "MIT",
+  "homepage": "https://scicontext.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/spacium-lab/scicontext"
+  }
+}

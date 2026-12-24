@@ -1,0 +1,26 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.scicontext/scicontext",
+  "title": "SciContext",
+  "description": "Formula-level arXiv & LaTeX theorem lookup, proof slices, and cross-symbol collision check.",
+  "version": "1.0.0",
+  "websiteUrl": "https://scicontext.com",
+  "repository": {
+    "url": "https://github.com/spacium-lab/scicontext",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.scicontext.com/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Optional Bearer API key (Bearer <YOUR_SCICONTEXT_API_KEY>). Omit for anonymous trial (30 queries/day/IP).",
+          "isRequired": false,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

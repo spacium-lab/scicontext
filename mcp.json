@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "scicontext": {
+      "type": "http",
+      "url": "https://api.scicontext.com/mcp"
+    }
+  }
+}

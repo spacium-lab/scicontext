@@ -1,0 +1,24 @@
+{
+  "name": "scicontext",
+  "version": "1.0.0",
+  "description": "Formula-level scientific literature, theorem collision, proof LaTeX slice, and empirical observation lookup via SciContext Public API v1.",
+  "author": {
+    "name": "Haitao Wang",
+    "email": "support@scicontext.com",
+    "url": "https://scicontext.com"
+  },
+  "homepage": "https://scicontext.com",
+  "repository": "https://github.com/spacium-lab/scicontext",
+  "license": "MIT",
+  "keywords": [
+    "scicontext",
+    "mcp",
+    "arxiv",
+    "latex",
+    "theorems",
+    "physics",
+    "mathematics"
+  ],
+  "skills": ["./skills/scicontext"],
+  "mcpServers": "./mcp.json"
+}
